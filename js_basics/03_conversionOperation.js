@@ -1,0 +1,59 @@
+// let score = 100
+// console.log(typeof score); // number
+
+// let scoreString = "100"
+// console.log(typeof scoreString); // string
+// console.log(Number(scoreString)); // 100
+
+// let scoreInNumber = Number(scoreString);
+// console.log(typeof scoreInNumber); // number
+
+// let score2 = "100abc"
+// console.log(typeof score2);
+// console.log(Number(score2)); // NaN (Not a Number)
+
+// let score3 = null
+// console.log(typeof score3); // object
+// console.log(Number(score3)); // 0
+
+// let score4 = undefined
+// console.log(typeof score4); // undefined
+// console.log(Number(score4)); // NaN
+
+// let score5 = true
+// console.log(typeof score5); // boolean
+// console.log(Number(score5)); // 1
+
+// let score6 = "Tapu"
+// console.log(typeof score6); // string
+// console.log(Number(score6)); // NaN
+
+
+// let isLoggedIn = 1
+
+// let booleanIsLoggedIn = Boolean(isLoggedIn)
+// console.log(booleanIsLoggedIn); // true
+
+// let isLoggedIn2 = ""
+// let booleanIsLoggedIn2 = Boolean(isLoggedIn2)
+// console.log(booleanIsLoggedIn2); // false
+
+
+// let isLoggedIn3 = "tapu"
+// let booleanIsLoggedIn3 = Boolean(isLoggedIn3)
+// console.log(booleanIsLoggedIn3); // true
+
+// 1 => true
+// 0 => false
+// "" => false
+// "tapu" => true
+
+
+let someNumber = 123
+let stringNumber = String(someNumber)
+console.log(stringNumber); // "123"
+console.log(typeof stringNumber); // string
+
+
+//NOTE :1) Number() tries to convert the entire string.
+//      2) parseInt() reads the integer from the beginning until it encounters an invalid character.
