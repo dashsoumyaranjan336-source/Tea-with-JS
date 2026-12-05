@@ -94,3 +94,22 @@ console.log(+""); // 0
 console.log(+null); // 0
 console.log(+undefined); // NaN
 
+//! pre-increment (++x)
+
+// Pre-increment increases the variable's value by 1 first, then uses the updated value.
+
+// example:
+// let x = 5;
+// let y = ++x;
+// console.log(x); // 6
+// console.log(y); // 6
+
+// ! post - increment (x++)
+
+// Post-increment uses the variable's current value first, then increases it by 1.
+
+// example:
+// let x = 5;
+// let y = x++;
+// console.log(x); // 6
+// console.log(y); // 5
