@@ -49,11 +49,48 @@
 // "tapu" => true
 
 
-let someNumber = 123
-let stringNumber = String(someNumber)
-console.log(stringNumber); // "123"
-console.log(typeof stringNumber); // string
+// let someNumber = 123
+// let stringNumber = String(someNumber)
+// console.log(stringNumber); // "123"
+// console.log(typeof stringNumber); // string
 
 
-//NOTE :1) Number() tries to convert the entire string.
+//!NOTE :1) Number() tries to convert the entire string.
 //      2) parseInt() reads the integer from the beginning until it encounters an invalid character.
+//      3) Unary plus (+) tries to convert a value into a number.
+
+
+// ************ Operations **************
+
+
+let value = 3 
+let negValue = -value
+// console.log(negValue); // -3
+
+// console.log(2+2);
+// console.log(2-2);
+// console.log(2*2);
+// console.log(2**3);
+// console.log(2/3);
+// console.log(2%3);
+
+// let str1 = "Tapu"
+// let str2 = " Dash"
+// let str3 = str1 + str2
+// console.log(str3);
+
+// console.log("1"+2); // "12"
+// console.log(1+"2"); // "12"
+// console.log("1"+2+2);// "122"
+// console.log(1+2+"2");// "32"
+// console.log((3+4)*5%3); // 2
+
+console.log(+true); // 1
+console.log(+false);// 0
+
+// console.log(true+); // error
+
+console.log(+""); // 0
+console.log(+null); // 0
+console.log(+undefined); // NaN
+
